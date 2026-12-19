@@ -1,0 +1,109 @@
+{
+  "H2_holdout": "not_measured",
+  "H3": "untested",
+  "M2_holdout": {
+    "completed_cases": 580,
+    "planned_cases": 1034,
+    "status": "unavailable"
+  },
+  "analysis_status": "PRIMARY_H1_COMPLETE_PANEL_PARTIAL",
+  "champion": "M1",
+  "diagnostics": {
+    "M0": {
+      "executable_rate": 0.6102514506769826,
+      "generation_median_seconds": 0.6124651999998605,
+      "generation_p95_seconds": 1.6162711050019418,
+      "parse_rate": 0.9990328820116054,
+      "unknown_or_ambiguous_column": 368
+    },
+    "M1": {
+      "executable_rate": 0.7785299806576402,
+      "generation_median_seconds": 0.960908199998812,
+      "generation_p95_seconds": 2.8191965000012678,
+      "parse_rate": 0.9961315280464217,
+      "unknown_or_ambiguous_column": 214
+    }
+  },
+  "historical_sft": {
+    "active_step_seconds": 1841.0495114999976,
+    "examples": 5890,
+    "frozen_base_parameters": 494032768,
+    "peak_reserved_bytes": 2355101696,
+    "trainable_parameters": 1081344,
+    "updates": 737
+  },
+  "holdout": "Spider 1.0 public dev as a project holdout",
+  "internal_validation": {
+    "H1_95_pp": [
+      10.13,
+      19.42
+    ],
+    "H1_pp": 14.63,
+    "H2_95_pp": [
+      -42.51,
+      -31.7
+    ],
+    "H2_pp": -36.95,
+    "correct": {
+      "M0": 474,
+      "M1": 636,
+      "M2": 227
+    },
+    "n": 1107
+  },
+  "paired_groups_sha256": "51856774213741013839b339d687435b4b527004ab2ac287cdc8ed86ba48d3d9",
+  "panel": "PARTIAL",
+  "primary": {
+    "H1": {
+      "group_directions": {
+        "decrease": 3,
+        "increase": 16,
+        "tie": 1
+      },
+      "interpretation": "positive",
+      "interval": {
+        "clusters": 20,
+        "draws": 10000,
+        "macro": {
+          "lower": 0.1147256451079593,
+          "upper": 0.23430604162957153
+        },
+        "micro": {
+          "lower": 0.08725376196990424,
+          "upper": 0.1927588847534666
+        },
+        "seed": 42
+      },
+      "macro_delta": 0.1740181964507686,
+      "micro_delta": 0.13829787234042554,
+      "pair_counts": {
+        "both_correct": 360,
+        "both_incorrect": 393,
+        "gains": 212,
+        "losses": 69
+      }
+    },
+    "models": {
+      "M0": {
+        "correct": 429,
+        "macro": 0.42116302746933665,
+        "micro": 0.4148936170212766
+      },
+      "M1": {
+        "correct": 572,
+        "macro": 0.5951812239201052,
+        "micro": 0.5531914893617021
+      }
+    },
+    "n": 1034
+  },
+  "provenance": {
+    "independent_recalculation_sha256": "220e6558693e7fd230add14c74422a556e8404476c065330b55ae3e7438710e8",
+    "review_archive_sha256": "aa6001f4707416097205d4f707b91e0abf6c207ad7399c2014a2b2ed850cf89a",
+    "sealed_primary_sha256": "e7a9962257ed52cc8de93505876bb02224de5e10148fa1f583387ccd86d40db6"
+  },
+  "schema_version": 1,
+  "scope_amendment": "post-opening, before H1 aggregation",
+  "score": "sqlite-ex-v1",
+  "stress": "not_run"
+}

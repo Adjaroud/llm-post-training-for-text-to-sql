@@ -1,0 +1,162 @@
+[
+  {
+    "gains": 6,
+    "group": "group_01",
+    "losses": 0,
+    "m0_correct": 2,
+    "m1_correct": 8,
+    "n": 16
+  },
+  {
+    "gains": 8,
+    "group": "group_02",
+    "losses": 10,
+    "m0_correct": 21,
+    "m1_correct": 19,
+    "n": 92
+  },
+  {
+    "gains": 8,
+    "group": "group_03",
+    "losses": 4,
+    "m0_correct": 28,
+    "m1_correct": 32,
+    "n": 45
+  },
+  {
+    "gains": 15,
+    "group": "group_04",
+    "losses": 1,
+    "m0_correct": 6,
+    "m1_correct": 20,
+    "n": 30
+  },
+  {
+    "gains": 25,
+    "group": "group_05",
+    "losses": 5,
+    "m0_correct": 44,
+    "m1_correct": 64,
+    "n": 84
+  },
+  {
+    "gains": 18,
+    "group": "group_06",
+    "losses": 5,
+    "m0_correct": 28,
+    "m1_correct": 41,
+    "n": 82
+  },
+  {
+    "gains": 12,
+    "group": "group_07",
+    "losses": 3,
+    "m0_correct": 22,
+    "m1_correct": 31,
+    "n": 38
+  },
+  {
+    "gains": 5,
+    "group": "group_08",
+    "losses": 7,
+    "m0_correct": 59,
+    "m1_correct": 57,
+    "n": 80
+  },
+  {
+    "gains": 7,
+    "group": "group_09",
+    "losses": 0,
+    "m0_correct": 4,
+    "m1_correct": 11,
+    "n": 18
+  },
+  {
+    "gains": 19,
+    "group": "group_10",
+    "losses": 5,
+    "m0_correct": 21,
+    "m1_correct": 35,
+    "n": 56
+  },
+  {
+    "gains": 5,
+    "group": "group_11",
+    "losses": 6,
+    "m0_correct": 32,
+    "m1_correct": 31,
+    "n": 40
+  },
+  {
+    "gains": 10,
+    "group": "group_12",
+    "losses": 4,
+    "m0_correct": 9,
+    "m1_correct": 15,
+    "n": 42
+  },
+  {
+    "gains": 3,
+    "group": "group_13",
+    "losses": 0,
+    "m0_correct": 27,
+    "m1_correct": 30,
+    "n": 40
+  },
+  {
+    "gains": 1,
+    "group": "group_14",
+    "losses": 0,
+    "m0_correct": 1,
+    "m1_correct": 2,
+    "n": 4
+  },
+  {
+    "gains": 3,
+    "group": "group_15",
+    "losses": 3,
+    "m0_correct": 23,
+    "m1_correct": 23,
+    "n": 30
+  },
+  {
+    "gains": 17,
+    "group": "group_16",
+    "losses": 9,
+    "m0_correct": 23,
+    "m1_correct": 31,
+    "n": 78
+  },
+  {
+    "gains": 15,
+    "group": "group_17",
+    "losses": 4,
+    "m0_correct": 26,
+    "m1_correct": 37,
+    "n": 62
+  },
+  {
+    "gains": 5,
+    "group": "group_18",
+    "losses": 1,
+    "m0_correct": 8,
+    "m1_correct": 12,
+    "n": 15
+  },
+  {
+    "gains": 17,
+    "group": "group_19",
+    "losses": 2,
+    "m0_correct": 27,
+    "m1_correct": 42,
+    "n": 120
+  },
+  {
+    "gains": 13,
+    "group": "group_20",
+    "losses": 0,
+    "m0_correct": 18,
+    "m1_correct": 31,
+    "n": 62
+  }
+]

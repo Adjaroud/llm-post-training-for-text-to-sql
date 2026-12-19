@@ -1,0 +1,257 @@
+{
+  "sqlforge/__init__.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "sqlforge/audit.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/audit.py",
+        "sha256": "d338cfc5c8aae2b7c52d9fdb537df46e3f5a5632fed0ad4cda58d953459a2f0d"
+      }
+    ],
+    "sha256": "d338cfc5c8aae2b7c52d9fdb537df46e3f5a5632fed0ad4cda58d953459a2f0d"
+  },
+  "sqlforge/audit_sqlite.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/audit_sqlite.py",
+        "sha256": "2be4852b05596b4e58a898113ae3175f394b131f112638635ea54c9dce07e69c"
+      }
+    ],
+    "sha256": "2be4852b05596b4e58a898113ae3175f394b131f112638635ea54c9dce07e69c"
+  },
+  "sqlforge/public_data_v1.py": {
+    "kind": "versioned view; private database literals and their gate removed together",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint02_data.py",
+        "sha256": "e81b3ca10e88f64158de26614d2f6dbf28b3126c8a106101fcb07a4e2cf3f9f4"
+      }
+    ],
+    "sha256": "c94b0e3d8841afaf1c2cba3ebc488b64c7fc29162860b2b93d48ef0616858920"
+  },
+  "sqlforge/public_dpo_checks_v1.py": {
+    "kind": "versioned extract; function bodies preserved",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint04b_quality.py",
+        "sha256": "4e80313156b1a21e482763a386623a8640e420e9218b3616a145fa4400959e96",
+        "unchanged_symbols": [
+          "LEX",
+          "ALGEBRA",
+          "result_shape",
+          "comparison",
+          "semantic_view"
+        ]
+      },
+      {
+        "path": "sqlforge/sprint04a_run.py",
+        "sha256": "bbc42ffe78787ad5e15de32e6594b7d6f1a340932c0efd1774c33582a038fcc6",
+        "unchanged_symbols": [
+          "full_token_hash",
+          "validate_reference"
+        ]
+      }
+    ],
+    "sha256": "f23526e996ca3a8649ab93ed7881b656fd2ef31f165720dac5025037dad53c4f"
+  },
+  "sqlforge/public_reward_checks_v1.py": {
+    "kind": "versioned extract; function bodies preserved",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint04a_data.py",
+        "sha256": "be3a5de6ac746b213e6921a20d0512be6de04032195e1928b04324d3cdf5303c",
+        "unchanged_symbols": [
+          "SQL_UNITS"
+        ]
+      },
+      {
+        "path": "sqlforge/sprint05a_reward.py",
+        "sha256": "c757a299489c6eebcf56350ee289a17cb656620c3a1cf04265f1b0f33bc55c3a",
+        "unchanged_symbols": [
+          "EOS_IDS",
+          "CAP",
+          "ALLOWED_START",
+          "reward_ids"
+        ]
+      },
+      {
+        "path": "sqlforge/sprint05d_qualify.py",
+        "sha256": "a1779f8322ad62b9256dfcf84668aafa18310565289e65f0f0863c53320d908b",
+        "unchanged_symbols": [
+          "coverage"
+        ]
+      }
+    ],
+    "sha256": "3d3603a570a154a81f3022658e617d9feef248c2a380b117a0631fc859e54985"
+  },
+  "sqlforge/public_sft_data_v1.py": {
+    "kind": "versioned view; private database literals and their gate removed together",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03b_data.py",
+        "sha256": "f868562a94530bf80d2bc602b489645a1a15bfadf05173c174d8296b75feaedc"
+      }
+    ],
+    "sha256": "b063cc16f7efe3d8d9c9d5b42d5d7fb12da1ade3c427bb50a277c378824395cc"
+  },
+  "sqlforge/scorer.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/scorer.py",
+        "sha256": "cfc5acfdc9a60b5ede54cd99fc00b6f9c02e6c7374018e214ce3e6257949582f"
+      }
+    ],
+    "sha256": "cfc5acfdc9a60b5ede54cd99fc00b6f9c02e6c7374018e214ce3e6257949582f"
+  },
+  "sqlforge/sprint02_data.py": {
+    "kind": "import compatibility shim",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint02_data.py",
+        "sha256": "e81b3ca10e88f64158de26614d2f6dbf28b3126c8a106101fcb07a4e2cf3f9f4"
+      }
+    ],
+    "sha256": "be19f54b7c49a245780dc70dcc254b579030578239a56fbf2d32e8175818da0a"
+  },
+  "sqlforge/sprint02_m0.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint02_m0.py",
+        "sha256": "a73f6a488b91fc0a289235fb5e9116bb5457a595e8cd0cb27c4ae8f048608d8e"
+      }
+    ],
+    "sha256": "a73f6a488b91fc0a289235fb5e9116bb5457a595e8cd0cb27c4ae8f048608d8e"
+  },
+  "sqlforge/sprint02_results.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint02_results.py",
+        "sha256": "80c082a062400939aeab788ec13e5b8c426c63bfc06070bedda5d598115264f0"
+      }
+    ],
+    "sha256": "80c082a062400939aeab788ec13e5b8c426c63bfc06070bedda5d598115264f0"
+  },
+  "sqlforge/sprint03a.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03a.py",
+        "sha256": "c1db4d03f81a66d75982d4639a5209ab0a6cfb8effe3d70b0088c52693ed6104"
+      }
+    ],
+    "sha256": "c1db4d03f81a66d75982d4639a5209ab0a6cfb8effe3d70b0088c52693ed6104"
+  },
+  "sqlforge/sprint03a_data.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03a_data.py",
+        "sha256": "d03a23267ec79f720e561a8ec3b13bd918ff548aaec68c900d3ccc3d3ce33dd4"
+      }
+    ],
+    "sha256": "d03a23267ec79f720e561a8ec3b13bd918ff548aaec68c900d3ccc3d3ce33dd4"
+  },
+  "sqlforge/sprint03a_engine.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03a_engine.py",
+        "sha256": "d133e90e7172053b830e02b2c32d1b62d033fc409a2627b0fb0619cefb914239"
+      }
+    ],
+    "sha256": "d133e90e7172053b830e02b2c32d1b62d033fc409a2627b0fb0619cefb914239"
+  },
+  "sqlforge/sprint03a_journal.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03a_journal.py",
+        "sha256": "eaf76669dbf741ee8729b00a78cad83deb9347da4339f985cbbb5dae45d1e58f"
+      }
+    ],
+    "sha256": "eaf76669dbf741ee8729b00a78cad83deb9347da4339f985cbbb5dae45d1e58f"
+  },
+  "sqlforge/sprint03b_checkpoint.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03b_checkpoint.py",
+        "sha256": "7a24e2df4cbc3a5e5685ed9241feb5de19ec7ed70d96bd9837d387fe8d785a00"
+      }
+    ],
+    "sha256": "7a24e2df4cbc3a5e5685ed9241feb5de19ec7ed70d96bd9837d387fe8d785a00"
+  },
+  "sqlforge/sprint03b_data.py": {
+    "kind": "import compatibility shim",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03b_data.py",
+        "sha256": "f868562a94530bf80d2bc602b489645a1a15bfadf05173c174d8296b75feaedc"
+      }
+    ],
+    "sha256": "57a129a15f4ab2dfdbf92e5ff0d80b25d3271e4bcdbeee25dbcc30caca978732"
+  },
+  "sqlforge/sprint03b_eval.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03b_eval.py",
+        "sha256": "118f4e2f87ba9d76a645440ffc38fc3e21da4bcceae45fec214be294d3413ba2"
+      }
+    ],
+    "sha256": "118f4e2f87ba9d76a645440ffc38fc3e21da4bcceae45fec214be294d3413ba2"
+  },
+  "sqlforge/sprint03b_train.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint03b_train.py",
+        "sha256": "87e1286b727498a51d6d2a3bec6d4faeb2d242e488289ee8eda38c35291bb314"
+      }
+    ],
+    "sha256": "87e1286b727498a51d6d2a3bec6d4faeb2d242e488289ee8eda38c35291bb314"
+  },
+  "sqlforge/sprint04a_data.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint04a_data.py",
+        "sha256": "be3a5de6ac746b213e6921a20d0512be6de04032195e1928b04324d3cdf5303c"
+      }
+    ],
+    "sha256": "be3a5de6ac746b213e6921a20d0512be6de04032195e1928b04324d3cdf5303c"
+  },
+  "sqlforge/sprint04a_dpo.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint04a_dpo.py",
+        "sha256": "4b715f5c2fa88dae6a414b9d01a53ff0178a35490744999337ec5e5ba1366f03"
+      }
+    ],
+    "sha256": "4b715f5c2fa88dae6a414b9d01a53ff0178a35490744999337ec5e5ba1366f03"
+  },
+  "sqlforge/sprint05e_metrics.py": {
+    "kind": "byte-identical archival source",
+    "original_sources": [
+      {
+        "path": "sqlforge/sprint05e_metrics.py",
+        "sha256": "a759a81f6827a81e85e6885d1e019dce7ae37228e4967b8ddf60c7d616a76f77"
+      }
+    ],
+    "sha256": "a759a81f6827a81e85e6885d1e019dce7ae37228e4967b8ddf60c7d616a76f77"
+  }
+}

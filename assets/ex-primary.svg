@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="400" viewBox="0 0 940 400" role="img">
+<title>SQLForge execution accuracy on internal validation and public dev holdout</title>
+<desc>Separate panels on the same percent scale. M1 is the primary candidate fixed before the holdout.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#162435">
+<text x="45" y="46" font-size="27" font-weight="700">SQLite execution accuracy</text>
+<text x="45" y="73" font-size="15" fill="#516479">Micro average on each split, measured with sqlite-ex-v1</text>
+<text x="100" y="119" font-size="18" font-weight="700">Internal validation</text>
+<text x="100" y="141" font-size="13" fill="#516479">n = 1,107 per model</text>
+<line x1="100.0" y1="158" x2="100.0" y2="310" stroke="#dce4ec"/>
+<text x="100.0" y="333" text-anchor="middle" font-size="12">0%</text>
+<line x1="168.75" y1="158" x2="168.75" y2="310" stroke="#dce4ec"/>
+<text x="168.75" y="333" text-anchor="middle" font-size="12">25%</text>
+<line x1="237.5" y1="158" x2="237.5" y2="310" stroke="#dce4ec"/>
+<text x="237.5" y="333" text-anchor="middle" font-size="12">50%</text>
+<line x1="306.25" y1="158" x2="306.25" y2="310" stroke="#dce4ec"/>
+<text x="306.25" y="333" text-anchor="middle" font-size="12">75%</text>
+<line x1="375.0" y1="158" x2="375.0" y2="310" stroke="#dce4ec"/>
+<text x="375.0" y="333" text-anchor="middle" font-size="12">100%</text>
+<text x="87" y="190" text-anchor="end" font-size="15" font-weight="700">M0</text>
+<rect x="100" y="172" width="117.751" height="25" fill="#596E86"/>
+<text x="226.751" y="190" font-size="14" font-weight="700">42.82%</text>
+<text x="87" y="239" text-anchor="end" font-size="15" font-weight="700">M1</text>
+<rect x="100" y="221" width="157.995" height="25" fill="#007D76"/>
+<text x="266.995" y="239" font-size="14" font-weight="700">57.45%</text>
+<text x="87" y="288" text-anchor="end" font-size="15" font-weight="700">M2</text>
+<rect x="100" y="270" width="56.391" height="25" fill="#996024"/>
+<text x="165.391" y="288" font-size="14" font-weight="700">20.51%</text>
+<text x="555" y="119" font-size="18" font-weight="700">Public dev project holdout</text>
+<text x="555" y="141" font-size="13" fill="#516479">n = 1,034 per model</text>
+<line x1="555.0" y1="158" x2="555.0" y2="310" stroke="#dce4ec"/>
+<text x="555.0" y="333" text-anchor="middle" font-size="12">0%</text>
+<line x1="623.75" y1="158" x2="623.75" y2="310" stroke="#dce4ec"/>
+<text x="623.75" y="333" text-anchor="middle" font-size="12">25%</text>
+<line x1="692.5" y1="158" x2="692.5" y2="310" stroke="#dce4ec"/>
+<text x="692.5" y="333" text-anchor="middle" font-size="12">50%</text>
+<line x1="761.25" y1="158" x2="761.25" y2="310" stroke="#dce4ec"/>
+<text x="761.25" y="333" text-anchor="middle" font-size="12">75%</text>
+<line x1="830.0" y1="158" x2="830.0" y2="310" stroke="#dce4ec"/>
+<text x="830.0" y="333" text-anchor="middle" font-size="12">100%</text>
+<text x="542" y="190" text-anchor="end" font-size="15" font-weight="700">M0</text>
+<rect x="555" y="172" width="114.096" height="25" fill="#596E86"/>
+<text x="678.096" y="190" font-size="14" font-weight="700">41.49%</text>
+<text x="542" y="239" text-anchor="end" font-size="15" font-weight="700">M1</text>
+<rect x="555" y="221" width="152.128" height="25" fill="#007D76"/>
+<text x="716.128" y="239" font-size="14" font-weight="700">55.32%</text>
+<text x="542" y="288" text-anchor="end" font-size="15" font-weight="700">M2</text>
+<text x="563" y="288" font-size="14">Unavailable</text>
+<text x="45" y="374" font-size="13" fill="#516479">M1 was selected before the public dev holdout was opened.</text>
+</g></svg>

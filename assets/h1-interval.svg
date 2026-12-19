@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="185" viewBox="0 0 840 185" role="img">
+<title>Holdout H1, paired M1 minus M0</title>
+<rect width="840" height="185" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#162435">
+<text x="35" y="35" font-size="21" font-weight="700">H1 · M1 − M0 · paired execution accuracy</text>
+<text x="35" y="60" font-size="14">Percentage points · 95% database-cluster bootstrap interval</text>
+<line x1="120" y1="110" x2="720" y2="110" stroke="#dce4ec" stroke-width="2"/>
+<line x1="420" y1="81" x2="420" y2="130" stroke="#899aab" stroke-dasharray="4 4"/>
+<line x1="535.08" x2="674.24" y1="110" y2="110" stroke="#007d76" stroke-width="5"/>
+<circle cx="602.41" cy="110" r="7" fill="#007d76"/>
+<text x="420" y="143" text-anchor="middle" font-size="12">0</text>
+<text x="420" y="166" text-anchor="middle" font-size="15">+13.83 pp (+8.73 to +19.28)</text>
+</g></svg>
