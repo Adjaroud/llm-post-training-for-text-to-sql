@@ -1,0 +1,4 @@
+# Preserve the bytes recorded in the public manifest.
+* -text
+/results/paired-groups.json text eol=lf
+/results/summary.json text eol=lf
