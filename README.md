@@ -1,4 +1,4 @@
-# SQLForge — Small-LLM Post-Training for Text-to-SQL
+# LLM Post-Training for Text-to-SQL: SFT, DPO and Reward Evaluation
 
 SQLForge studies Text-to-SQL post-training and evaluation on an RTX 3050 Laptop GPU with 4 GiB of VRAM. A rank-8 supervised LoRA improved local execution accuracy from **41.49% to 55.32%** on the project holdout. The paired gain was **+13.83 percentage points** (95% database-cluster CI **+8.73 to +19.28**, 1,034 cases across 20 databases unseen in project training). This is the prespecified primary H1 result.
 
